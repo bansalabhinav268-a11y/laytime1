@@ -1,0 +1,11 @@
+name,mobile,email,college,course,year,tech_knowledge
+John Smith,+1234567890,john.smith@email.com,MIT,Computer Science,3rd Year,JavaScript React Python
+Sarah Johnson,+1234567891,sarah.johnson@email.com,Stanford University,Software Engineering,2nd Year,Java Spring Boot MySQL
+Mike Chen,+1234567892,mike.chen@email.com,UC Berkeley,Data Science,4th Year,Python Machine Learning SQL
+Emily Davis,+1234567893,emily.davis@email.com,Harvard University,Information Technology,1st Year,HTML CSS JavaScript
+David Wilson,+1234567894,david.wilson@email.com,Carnegie Mellon,Computer Engineering,3rd Year,C++ Embedded Systems IoT
+Lisa Brown,+1234567895,lisa.brown@email.com,Georgia Tech,Cybersecurity,2nd Year,Network Security Ethical Hacking
+Tom Anderson,+1234567896,tom.anderson@email.com,University of Washington,Web Development,4th Year,React Node.js MongoDB
+Jessica Taylor,+1234567897,jessica.taylor@email.com,University of Texas,Mobile Development,1st Year,Swift iOS Development
+Ryan Martinez,+1234567898,ryan.martinez@email.com,UCLA,Game Development,3rd Year,Unity C# 3D Modeling
+Amanda White,+1234567899,amanda.white@email.com,Princeton University,AI/Machine Learning,2nd Year,TensorFlow PyTorch Deep Learning
